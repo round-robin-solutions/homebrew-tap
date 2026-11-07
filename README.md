@@ -1,6 +1,6 @@
 # Homebrew tap for Round Robin
 
-Casks published by [Round Robin](https://roundrobin.in).
+Casks published by [Round Robin Solutions](https://roundrobin.in).
 
 ## Bridgey by Round Robin
 
