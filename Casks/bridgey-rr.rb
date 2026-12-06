@@ -1,6 +1,6 @@
 cask "bridgey-rr" do
-  version "0.6.0-rr.1-beta.13"
-  sha256 "fe7652de8aba3e0e7fb32feb0adaf96396f34e4a0cd75c8aa6b6a3d2391a3e13"
+  version "1.0.0"
+  sha256 "1f42f9df640fb8f22d02254174252a62bebd96fb6caaeac8e374d5fc70921fc7"
 
   url "https://github.com/round-robin-solutions/bridgey/releases/download/v#{version}/Bridgey-RR-#{version}-macOS.dmg",
       verified: "github.com/round-robin-solutions/bridgey/"
@@ -12,7 +12,7 @@ cask "bridgey-rr" do
   # newest build, so betas are accepted as a fallback.
   livecheck do
     url :url
-    regex(/^v?(\d+(?:\.\d+)+-rr\.\d+(?:-beta\.\d+)?)$/i)
+    regex(/^v?(\d+(?:\.\d+)+(?:-rr\.\d+)?(?:-beta\.\d+)?)$/i)
     strategy :github_releases do |json, regex|
       releases = json.reject { |release| release["draft"] }
       stable = releases.reject { |release| release["prerelease"] }
