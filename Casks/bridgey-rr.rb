@@ -1,6 +1,6 @@
 cask "bridgey-rr" do
-  version "1.0.0"
-  sha256 "1f42f9df640fb8f22d02254174252a62bebd96fb6caaeac8e374d5fc70921fc7"
+  version "1.1.0"
+  sha256 "419213e7c2d161ba6a0de71a7223ac4d2c21d76ccce46f2ef44774d6c0ba24f6"
 
   url "https://github.com/round-robin-solutions/bridgey/releases/download/v#{version}/Bridgey-RR-#{version}-macOS.dmg",
       verified: "github.com/round-robin-solutions/bridgey/"
