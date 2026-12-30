@@ -12,7 +12,7 @@ brew install --cask round-robin-solutions/tap/bridgey-rr
 ```
 
 That taps this repository and installs `Bridgey by Round Robin.app` into `/Applications`. The app
-needs macOS 13 (Ventura) or later, and a current Homebrew (the cask uses `postflight_steps`).
+needs macOS 13.3 (Ventura) or later, and a current Homebrew (the cask uses `postflight_steps`).
 
 Homebrew 6 and later only load casks from non-official taps you trust. Installing the fully
 qualified name above trusts just this one cask. To install by short name instead, run

@@ -25,6 +25,7 @@ cask "bridgey-rr" do
 
   auto_updates true
   depends_on arch: :arm64
+  # Homebrew can only name a major version here; the caveats give the real minimum, macOS 13.3.
   depends_on macos: :ventura
 
   app "Bridgey by Round Robin.app"
@@ -46,4 +47,6 @@ cask "bridgey-rr" do
     "~/Library/Saved Application State/in.roundrobin.bridgey.savedState",
     "~/Library/WebKit/in.roundrobin.bridgey",
   ]
+
+  caveats "Bridgey needs macOS 13.3 or later."
 end
