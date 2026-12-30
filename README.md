@@ -38,9 +38,8 @@ recent build, and the app then keeps itself current.
 
 ### Which release the cask points at
 
-The cask points at the newest Stable release. No Stable release exists yet, so for now it points at
-the newest beta (currently `0.6.0-rr.1-beta.13`). This note goes away when the first Stable release
-is out. Beta releases are pinned only when the release is made with `--bump-cask`.
+The cask points at the newest Stable release. A beta is pinned only when it is released with
+`--bump-cask`.
 
 ### Ad-hoc signing and the quarantine flag
 
@@ -54,10 +53,9 @@ and choose **Open**.
 
 ### Checks
 
-`brew style round-robin-solutions/tap` is clean. `brew audit --cask --online` reports only that
-the pinned version is a GitHub pre-release, which goes away with the first Stable release. With
-`--new` it also reports that the repository is a fork and that the ad-hoc signature does not meet
-Gatekeeper's requirements; both are expected for this app.
+`brew style round-robin-solutions/tap` is clean. `brew audit --cask --online --new` reports that the
+repository is a fork and that the ad-hoc signature does not meet Gatekeeper's requirements. Both are
+expected for this app.
 
 ### What `zap` removes
 
